@@ -1,4 +1,4 @@
- <div align="center">
+ <!-- <div align="center">
 
 <img src="mansi-animated-hero.gif" width="100%" alt="Mansi animated coding banner" />
 
@@ -236,4 +236,114 @@ Student Basic Certification
 
 <sub>BUILD WITH CURIOSITY. ENGINEER WITH INTENTION.</sub>
 
-</div>
+</div> -->
+# 🏎️ MANSI AGARWAL
+### BUILD. PUSH. REPEAT.
+
+**SOFTWARE ENGINEERING | BACKEND SYSTEMS | FULL-STACK DEVELOPMENT**
+
+`INDIA` · `CSE UNDERGRADUATE` · `ASPIRING SOFTWARE ENGINEER`
+
+---
+
+> "Every millisecond matters. Every line of code counts."
+
+I'm a Computer Science undergraduate passionate about building reliable software, designing backend systems, and solving real-world engineering problems.
+
+My engineering focus:
+
+- Building backend-driven applications and REST APIs.
+- Developing full-stack applications using the MERN stack.
+- Exploring Java, Spring Boot, database architecture and system design.
+- Strengthening problem-solving and software engineering fundamentals.
+- Learning to build scalable, maintainable and secure systems.
+
+---
+
+## 🏁 01. ENGINEERING GARAGE
+
+| Engineering Domain | Technologies |
+|---|---|
+| Languages | Java · JavaScript · SQL |
+| Backend | Node.js · Express.js · Spring Boot |
+| Frontend | React.js · HTML · CSS |
+| Databases | MongoDB · MySQL |
+| API Engineering | REST APIs · JWT Authentication |
+| Developer Tools | Git · GitHub · Postman · VS Code |
+| Core CS | OOP · DBMS · OS · Computer Networks |
+
+---
+
+## 🏎️ 02. THE PROJECT GRID
+
+Projects built through experimentation, engineering and continuous improvement.
+
+### 01 — PERSONAL FINANCE DASHBOARD
+`MERN STACK` `BACKEND ENGINEERING`
+
+A finance management application featuring transactions, budgets, savings goals, analytics and financial insights.
+
+### 02 — FOOD²
+`MERN STACK` `FULL-STACK DEVELOPMENT`
+
+A restaurant web application featuring menu browsing, reservations, authentication and backend API integration.
+
+### 03 — TASKFLOW
+`JAVASCRIPT` `PRODUCTIVITY`
+
+A task management application focused on organising tasks and improving productivity.
+
+### 04 — RESTAURANT WEBSITE
+`WEB DEVELOPMENT` `JAVASCRIPT`
+
+A restaurant website developed during an AICTE-approved internship.
+
+[EXPLORE ALL REPOSITORIES](https://github.com/maanncodes09?tab=repositories)
+
+---
+
+## 🛠️ 03. THE ENGINEERING WORKSHOP
+
+**Currently developing my skills in:**
+
+- Java & Object-Oriented Programming
+- Backend Engineering
+- REST API Design
+- Spring Boot
+- Database Design
+- System Design Fundamentals
+- Data Structures & Algorithms
+
+---
+
+## 📡 04. LIVE TELEMETRY
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=maanncodes09&show_icons=true&theme=dark&hide_border=true&title_color=E10600&icon_color=E10600)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=maanncodes09&layout=compact&theme=dark&hide_border=true&title_color=E10600)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=maanncodes09&theme=dark&hide_border=true&ring=E10600&fire=E10600&currStreakLabel=E10600)
+
+---
+
+## 🏆 05. CAREER MILESTONES
+
+- AICTE-approved internship experience.
+- MongoDB Student Basic Certification.
+- Continuous development through personal and collaborative projects.
+- Exploring open-source contributions and engineering opportunities.
+
+---
+
+## 🏁 06. TEAM RADIO
+
+**Let's connect and build something meaningful.**
+
+[GitHub](https://github.com/maanncodes09) · [LinkedIn](YOUR_LINKEDIN_URL) · [Portfolio](YOUR_PORTFOLIO_URL)
+
+---
+
+### BUILD WITH PRECISION. ENGINEER WITH PURPOSE.
+
+`#BUILD` `#PUSH` `#REPEAT`
+
