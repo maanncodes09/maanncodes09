@@ -149,4 +149,10 @@ Strengthening JavaScript and Java fundamentals while building practical projects
 
 <sub>Always learning. Always iterating.</sub>
 
+## CONNECT WITH ME
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-E10600?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mansi-agarwal-316262332/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181818?style=for-the-badge&logo=github&logoColor=white)](https://github.com/maanncodes09)
+
 </div>
