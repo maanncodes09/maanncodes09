@@ -128,16 +128,17 @@ Strengthening JavaScript and Java fundamentals while building practical projects
 
 ## 05 / GITHUB TELEMETRY
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=maanncodes09&show_icons=true&hide_border=true&bg_color=00000000&title_color=E10600&icon_color=E10600&text_color=9CA3AF&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maanncodes09&layout=compact&hide_border=true&bg_color=00000000&title_color=E10600&text_color=9CA3AF" alt="Most used languages" />
-
-</div>
+## 05 / GITHUB TELEMETRY
 
 <div align="center">
 
-![Profile views](https://komarev.com/ghpvc/?username=maanncodes09&style=flat-square&color=E10600&label=PROFILE+VIEWS)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=maanncodes09&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E10600&icon_color=E10600&text_color=FFFFFF&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maanncodes09&layout=compact&hide_border=true&bg_color=0D1117&title_color=E10600&text_color=FFFFFF" />
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=maanncodes09&theme=dark&hide_border=true&background=0D1117&ring=E10600&fire=E10600&currStreakLabel=E10600" />
 
 </div>
 
