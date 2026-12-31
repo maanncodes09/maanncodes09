@@ -1,9 +1,8 @@
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/hero-mobile.gif">
-    <img src="assets/hero-animation.gif" width="100%" alt="Mansi Agarwal, Backend-Focused Full-Stack Developer. Build. Engineer. Evolve.">
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
+  <img src="./dark.svg" width="100%" alt="Mansi Agarwal, Backend-Focused Full-Stack Developer, B.Tech CSE student">
+</picture>
 
 <p align="center"><b>Mansi Agarwal · Backend-Focused Full-Stack Developer</b><br>
 B.Tech CSE student building with the MERN stack while learning it</p>
